@@ -47,5 +47,12 @@
         "Version":  "0.15.6",
         "Size":  12771453,
         "Sha256":  "1bcc8a606767d367205930ab0353af6255eaa56df5582705d91dbbd9a31d0fc4"
+    },
+    {
+        "Preview":  false,
+        "Url":  "https://github.com/lumi-up-sudo/up-abyss-releases/releases/download/v0.15.7/up-abyss-update.zip",
+        "Version":  "0.15.7",
+        "Size":  12773920,
+        "Sha256":  "0094213c0e949d334fda787403406bf6f728601053d6edef4f70badf70bc162c"
     }
 ]
