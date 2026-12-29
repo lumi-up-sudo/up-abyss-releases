@@ -138,5 +138,12 @@
     "Url": "https://github.com/lumi-up-sudo/up-abyss-releases/releases/download/v0.15.21/up-abyss-update.zip",
     "Preview": false,
     "Size": 15871705
+  },
+  {
+    "Preview": false,
+    "Sha256": "263d5492c04a7d1e5bcfd50759b3a05774eb85c60adc29b68e7127891697eb16",
+    "Url": "https://github.com/lumi-up-sudo/up-abyss-releases/releases/download/v0.15.22/up-abyss-update.zip",
+    "Version": "0.15.22",
+    "Size": 15553035
   }
 ]
